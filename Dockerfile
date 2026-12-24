@@ -1,6 +1,6 @@
 # Container image for running passkeytool serve on Cloud Run or any other
 # container platform. Data lives in /tmp, so it resets with the container.
-FROM golang:1.26 AS build
+FROM golang:1.27 AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
